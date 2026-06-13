@@ -1,0 +1,21 @@
+page {
+    includeCSS {
+        theme = EXT:bca14/Resources/Public/Scss/Theme/theme.scss
+    }
+
+    includeJSLibs {
+
+    }
+
+    includeJS {
+
+    }
+
+    includeJSFooterlibs {
+
+    }
+
+    includeJSFooter {
+        bca14_scripts = EXT:bca14/Resources/Public/JavaScript/main.js
+    }
+}
